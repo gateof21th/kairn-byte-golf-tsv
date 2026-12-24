@@ -10,3 +10,5 @@ BigInt), other text lexicographically; rows without a second column sort
 first, and equal keys keep their input order.
 
 Run: `node main.ts < input.tsv`
+
+`main.ts` is 443 bytes.
