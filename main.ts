@@ -1,0 +1,2 @@
+let d='';
+process.stdin.on('data',c=>d+=c).on('end',()=>{let r=d.split('\n'),k=x=>x.split('\t')[1]||'',g=c=>c>'/'&&c<':';if(!r.at(-1))r.pop();r.sort((a,b)=>{a=k(a);b=k(b);let i=0,j=0;while(a[i]&&b[j]){let x=a[i],y=b[j];if(g(x)&&g(y)){let p=i,q=j;while(g(a[i]))i++;while(g(b[j]))j++;let u=BigInt(a.slice(p,i)),v=BigInt(b.slice(q,j));if(u!=v)return u<v?-1:1}else{if(x!=y)return x<y?-1:1;i++;j++}}return a.length-i-b.length+j});if(r.length)console.log(r.join('\n'))});
